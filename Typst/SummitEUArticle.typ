@@ -50,7 +50,7 @@
     header: none,
     footer: context {
       let pg = counter(page).get().first()
-      let left-content = text(9pt, style: "italic")[RISC-V Summit Europe, Bologna, 8-12th June 2026]
+      let left-content = text(9pt, style: "italic")[RISC-V Summit Europe, Granada, 14-18th June 2027]
       let right-content = text(9pt, weight: "bold")[#pg]
       if calc.odd(pg) {
         grid(columns: (1fr, 1fr), left-content, align(right, right-content))
