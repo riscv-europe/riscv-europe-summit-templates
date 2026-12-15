@@ -128,10 +128,9 @@
   }
   v(0.8em)
 
-  // Abstract
-  align(left, text(10pt, weight: "bold")[Abstract])
+  align(center, text(10pt, weight: "bold")[Abstract])
   v(0.3em)
-  text(9pt, style: "italic", abstract)
+  pad(x: 1cm, text(9pt, style: "italic", abstract))
   v(0.5em)
 
   // --- Two-column body ---
